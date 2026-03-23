@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 cambio desde main
+=======
+Cambio en linea1 desde rama_b por AlbertoCantero
+>>>>>>> Rama_B
